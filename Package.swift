@@ -2,11 +2,11 @@
 
 import PackageDescription
 
-let sdkVersion = "9.15.0"
+let sdkVersion = "10.0.0"
 let baseUrl = "https://adsdk.bing.net/mobile/ios/releases"
 
 let googleAdapterChecksum = """
-d96874a8a7085ef78b5ff771f7065ddad69d0f17cab2bb0ada8f496d013721f1
+68d3519a8a2700d6463b6c67b81ef78c6e262917a6444ed1a8161f06c6758f46
 """
 
 let package = Package(
